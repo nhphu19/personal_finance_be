@@ -1,0 +1,35 @@
+AllCops:
+  EnabledByDefault: true
+  Exclude:
+    - bin/**/*
+    - test/**/*
+    # - config/**/*
+    - app/channels/**/*
+    - app/mailers/**/*
+    - Gemfile
+    - Rakefile
+Style/FrozenStringLiteralComment:
+  Enabled: false
+Style/Documentation:
+  Enabled: false
+Style/DocumentationMethod:
+  Enabled: false
+Style/Copyright:
+  Description: 'Include a copyright notice in each file before any code.'
+  Enabled: false
+  VersionAdded: '0.30'
+  Notice: '^Copyright (\(c\) )?2[0-9]{3} .+'
+  AutocorrectNotice: ''
+Lint/NumberConversion:
+  Enabled: false
+Metrics/ModuleLength:
+  Max: 300
+
+Metrics/MethodLength:
+  Max: 50
+Style/MissingElse:
+  Enabled: false
+
+Naming/InclusiveLanguage:
+  Enabled: false
+
